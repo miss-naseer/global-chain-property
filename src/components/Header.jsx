@@ -1,15 +1,14 @@
-// src/components/Header.js
 import React, { useState } from 'react';
 import { Link, Menu, X } from 'lucide-react'; 
 import logoImage from '../assets/image1.png';
 
 const Header = () => {
-  // State to manage the visibility of the mobile menu
+
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
     { name: 'Home', href: '/' },
-    { name: 'How It Works', href: '#how-it-works' }, // Added IDs for scrolling
+    { name: 'How It Works', href: '#how-it-works' }, 
     { name: 'Properties', href: '#properties' },
     { name: 'FAQs', href: '#faq' },
     { name: 'Sign Up', href: '/signup' },
