@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import MarketHeader from '../components/MarketHeader'; 
 import { Search, Sliders, Menu } from 'lucide-react'; 
+import { Link} from 'react-router-dom';
 import image1 from '../assets/herobg1.jpg'
 import image2 from '../assets/herobg2.jpg'
 import image3 from '../assets/herobg3.jpg'
@@ -54,13 +55,13 @@ const Marketplace = () => {
             <MarketHeader />
 
             <div className="flex space-x-2 py-2">
-                <motion.a 
-                    href="/dashboard" 
+                <Link
+                    to="/dashboard" 
                     className="py-2 space-x-2 ml-[10px] mb-[-15px] mt-[20px] px-4 bg-gray-100 text-[#222222] border border-[#222222] font-semibold rounded-full text-sm  md:hidden "
-                    whileHover={{ scale: 1.05 }}
+                    
                 >
                     My Dashboard
-                </motion.a>
+                </Link>
             </div>
 
             <div className="flex items-center space-x-4 pt-4">

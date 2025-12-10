@@ -2,12 +2,13 @@ import React from 'react';
 import { UserCircle } from 'lucide-react'; 
 import { motion } from 'framer-motion';
 import logoImage from '../assets/image1.png';
+import { Link } from 'react-router-dom';
 
 const NAVY = '#222222';
 const GOLD = '#DEC05f'; 
 
 const MarketHeader = () => {
-    // Note: In a real app, 'John Doe' and the Avatar would come from user state/context.
+    
     const userName = "John Doe"; 
     const isVerified = true; 
 
@@ -25,20 +26,20 @@ const MarketHeader = () => {
 
                     {/* App Navigation Buttons (Dashboard, Market) */}
                     <div className="flex space-x-2">
-                        <motion.a 
-                            href="/marketplace" 
+                        <Link
+                            to="/marketplace" 
                             className="py-2 px-4 bg-[#222222] text-[#DEC05F] font-semibold rounded-full text-sm hidden sm:block"
                             whileHover={{ scale: 1.05 }}
                         >
                             Marketplace
-                        </motion.a>
-                        <motion.a 
-                            href="/dashboard" 
+                        </Link>
+                        <Link
+                            to="/dashboard" 
                             className="py-2  ml-[90px] px-4 bg-gray-100 text-[#222222] border border-[#222222] font-semibold rounded-full text-sm  hidden sm:block"
                             whileHover={{ scale: 1.05 }}
                         >
                             My Dashboard
-                        </motion.a>
+                        </Link>
                     </div>
 
 
