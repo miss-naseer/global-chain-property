@@ -57,7 +57,7 @@ const Marketplace = () => {
             <div className="flex space-x-2 py-2">
                 <Link
                     to="/dashboard" 
-                    className="py-2 space-x-2 ml-[10px] mb-[-15px] mt-[20px] px-4 bg-gray-100 text-[#222222] border border-[#222222] font-semibold rounded-full text-sm  md:hidden "
+                    className="py-2 space-x-2 ml-[10px] relative z-50 mb-[-15px] mt-[20px] px-4 bg-gray-100 text-[#222222] border border-[#222222] font-semibold rounded-full text-sm  md:hidden "
                     
                 >
                     My Dashboard

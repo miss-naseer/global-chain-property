@@ -47,7 +47,7 @@ const sidebarLinks = [
     { name: 'Documents', icon: FileText, href: '/dashboard/documents', current: false },
 ];
 
-const Dashboard = () => {
+const   Portfolio = () => {
     
     const formatCurrency = (value) => {
         return `$${value.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
@@ -66,10 +66,10 @@ const Dashboard = () => {
              <div className="flex space-x-2 py-2">
                 <Link
                     to="/marketplace" 
-                    className="py-2 space-x-2 ml-[10px] mb-[-15px] mt-[20px] px-4 bg-gray-100 text-[#222222] border border-[#222222] font-semibold rounded-full text-sm  md:hidden "
+                    className="py-2 space-x-2 ml-[10px] relative z-50  mt-[20px] px-4 bg-gray-100 text-[#222222] border border-[#222222] font-semibold rounded-full text-sm  md:hidden "
                     
                 >
-                    My Dashboard
+                    MarketPlace
                 </Link>
             </div>
 
@@ -206,4 +206,4 @@ const Dashboard = () => {
     );
 };
 
-export default Dashboard;
+export default Portfolio;
